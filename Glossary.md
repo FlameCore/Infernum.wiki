@@ -8,7 +8,7 @@ A **module** is an extension that provides a controller. It can be mounted with 
 
 **Example**
 
-Our site defines this `site.yml` file:
+Our [website](#website) defines this `site.yml` file:
 
 ```yml
 routes:
