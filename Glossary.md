@@ -4,22 +4,9 @@ A **website** or just **site** is a domain of your application. Each site config
 
 ### Module
 
-A **module** is an extension that provides a controller. It can be mounted with its base name or an alias. The first segment of the page path is then mapped to the mountpoint names.
+A **module** is an extension that provides a controller.
 
-**Example**
-
-Our [website](#website) defines this `site.yml` file:
-
-```yml
-routes:
-    - { module: vendor/module } # auto-generated mountpoint 'module'
-    - { module: vendor/another-module, alias: foo } # aliased mountpoint 'foo'
-```
-
-The module controllers can then be accessed over the page path as follows:
-
-* `module` points to module `vendor/module`
-* `foo` points to module `vendor/another-module`
+**See also:** [How do Modules work?](How-do-Modules-work%3F)
 
 ### Plugin
 
