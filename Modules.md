@@ -2,9 +2,15 @@
 
 ## Structure
 
-A module consists of at least two files: `module.yml` (meta information) and `controller.php` (controller).
+A module consists of at least two files:
 
-There are also two directories that can be used: `templates/` (for views and other templates) and `public/` (for public files).
+* `module.yml` containing meta information
+* `controller.php` containing the controller
+
+There are also two directories that can be used:
+
+* `templates/` for views and other templates
+* `public/` for public files
 
 ## Using Modules
 
