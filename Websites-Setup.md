@@ -1,4 +1,4 @@
-**Websites** are domains of your application. Each site setup is placed in `websites/<SITENAME>/` directory.
+**Websites** are domains of your application. Each site setup is placed in the `websites/` directory as an accordingly named subdirectory.
 
 ## Structure
 
